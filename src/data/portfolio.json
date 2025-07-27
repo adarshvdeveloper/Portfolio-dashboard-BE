@@ -1,0 +1,23 @@
+[
+  {
+    "stockName": "HDFC Bank",
+    "purchasePrice": 1490,
+    "quantity": 50,
+    "nseCode": "HDFCBANK.NS",
+    "sector": "Financials"
+  },
+  {
+    "stockName": "Bajaj Finance",
+    "purchasePrice": 6466,
+    "quantity": 15,
+    "nseCode": "BAJFINANCE.NS",
+    "sector": "Financials"
+  },
+  {
+    "stockName": "ICICI Bank",
+    "purchasePrice": 780,
+    "quantity": 84,
+    "nseCode": "ICICIBANK.NS",
+    "sector": "Financials"
+  }
+]
